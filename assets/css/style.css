@@ -1,0 +1,80 @@
+
+
+
+
+
+.main_header_div{
+background-color:#8CA9FF;
+display: flex;
+justify-content: space-between;
+
+}
+.header_left_side{
+
+display: flex;
+align-items: center;
+width: 40%;
+
+}
+.header_left_side img{
+    width: 20%;
+    height: 10%;
+   
+
+}
+.header_left_side label{
+
+    font-size:40px ;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(11, 11, 51);
+}
+.page_logo_div{
+   
+
+}
+.header_right_side{
+    width:50%;
+    height: 15%;
+    justify-items: right;
+    display: flex;
+    justify-content:right;
+    align-content:center ;
+
+    
+}
+
+.header_right_side input{
+cursor: text;
+border-radius: 0.2rem;
+margin-right: 45px;
+border:none;
+outline: none;
+background-color: antiquewhite;
+color:#778873;
+font-size: 30px;
+border-bottom: 1px;
+align-items: right;
+
+
+}
+.page_titel_div{
+
+display: flex;
+align-items: center;
+width: 20%;
+
+}
+
+
+.page_titel_div{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+
+}
+.page_logo_div label{
+   
+align-items:self-end;
+font-size: 40px;
+align-items: center;
+}
+
